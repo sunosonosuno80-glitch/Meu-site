@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seguidores para Instagram</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      margin: 0;
+      padding: 0;
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      font-size: 1.1em;
+      opacity: 0.95;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card {
+      background: #ffffff;
+      color: #333;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #833ab4;
+    }
+    .price {
+      font-size: 2em;
+      font-weight: bold;
+      color: #fd1d1d;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: #25d366;
+      color: #fff;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 1.1em;
+      font-weight: bold;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #1ebe5d;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Venda de Seguidores para Instagram</h1>
+    <p>Aumente sua presença no Instagram de forma rápida e prática</p>
+  </header>  <div class="container">
+    <div class="card">
+      <h2>Plano Disponível</h2>
+      <p><strong>100 Seguidores Reais</strong></p>
+      <p class="price">R$ 2,00</p>
+      <ul>
+        <li>Entrega rápida</li>
+        <li>Ideal para dar engajamento inicial</li>
+        <li>Suporte direto pelo WhatsApp</li>
+      </ul>
+      <a class="btn" href="https://wa.me/5512988590174?
